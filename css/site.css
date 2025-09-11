@@ -1,0 +1,209 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+
+.navbar .navbar-nav .nav-link,
+.navbar-brand {
+    color: #3a6cf4;
+    font-size: 20px;
+    padding-right: 40px;
+    font-weight: bold;
+    
+}
+.navbar{
+    background-color: #1a1a1a;
+}
+    a.navbar-brand{
+    padding-left: 60px;
+    color: #3a6cf4 !important;
+}
+        a.navbar-brand:hover{
+    color: #601cfc !important;
+    }
+
+    .navbar-toggler:focus{
+        box-shadow: none;
+    }
+
+/* test */
+.navbar .navbar-nav .nav-link:hover{
+    color: #601cfc;    
+    
+}
+section{
+    padding: 50px 90px ;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("");
+    background-position: center ;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.main h1{
+    color: white;
+    font-size: 40px;
+    font-weight: 500;
+}
+.main h3{
+    color: white;
+}
+
+.social-icon{
+    
+    font-size: 40px;
+    padding-left: 30px;
+}
+.pho{
+    width: 500px;
+    height: 500px;
+    border-radius: 40%;
+    object-fit: cover;
+    border: 1px solid white;
+    margin: auto;
+}
+@media (max-width:600px){
+    .pho{
+        width: 400px;
+        height: 300px;
+        border-radius: 10%;
+    }
+}
+section{
+    background-color: #1a1a1a;
+}
+.social-icon .fa-facebook{
+    color:#1877f2
+    
+}
+.social-icon .fa-facebook:hover {
+    transform: scale(1.5);
+}
+.social-icon .fa-linkedin{
+    color: #0a66c2;
+}
+.social-icon .fa-linkedin:hover {
+    transform: scale(1.5);
+}
+.social-icon .fa-instagram {
+    color: #fd1d1d
+}
+.social-icon .fa-instagram:hover{
+    transform: scale(1.5);
+}
+.social-icon .fa-github{
+    color: #333;
+}
+.social-icon .fa-github:hover{
+    transform: scale(1.5);
+}
+.skills .fa-html5, .skills .fa-css, .skills .fa-js , .skills .fa-bootstrap {
+    font-size: 90px;
+    cursor: pointer;
+}
+
+.skills .fa-bootstrap {
+    color: #2b80ff;
+}
+.skills{
+    background-color: #fff;
+}
+.skills h1{
+    color: black;
+    font-weight: bold;
+}
+.skills .fa-html5{
+    color: #e34f26;
+}
+.skills .fa-css{
+    color: #002561;
+}
+.skills .fa-js{
+    color: #f7df1e;
+}
+
+.skills svg{
+    width: 100px;
+}
+h1.test{
+    font-weight: bold;
+}
+.box{
+    font-size: 40px;
+}
+
+.skills .fa-react{
+    font-size: 90px;
+    color: #00d8ff;
+}
+.project{
+    background-color: #141414;
+}
+.project h1{
+    color: white;
+    font-weight: bold;
+}
+
+.project .main-btn{
+    width: 50%;
+    color: white;
+    font-weight: bold;
+
+
+}
+.project .main-btn:hover {
+    transform: scale(1.1);
+
+}
+
+.box {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease;
+    margin: auto;
+}
+
+.box:hover {
+    transform: translateY(-19px);
+}
+
+.box-icon {
+    font-size: 50px;
+    color: #1976d2;
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    margin: 10px 0;
+    color: #1976d2;
+    font-size: 20px;
+}
+
+.box p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.4;
+    font-weight: bold;
+}
+footer{
+    text-align: center;
+    background-color: #002561;
+    color: black;
+    padding: 20px 0 20px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+footer span{
+    color:#601cfc ;
+}
